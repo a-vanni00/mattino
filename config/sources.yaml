@@ -1,0 +1,59 @@
+# Fonti del briefing. Modifica liberamente: aggiungi, togli, sposta di sezione.
+# Ogni fonte: name (nome mostrato), url (feed RSS/Atom), section (sezione in cui finisce).
+# Se un feed non risponde viene saltato e segnalato in fondo al briefing.
+
+settings:
+  hours_back: 24          # notizie delle ultime N ore
+  max_per_feed: 8         # quante notizie al massimo per fonte vengono passate all'IA
+  max_per_section: 5      # quante notizie per sezione nel briefing finale
+  target_hour: 6          # ora (Italia) dopo la quale parte il briefing
+  target_minute: 25
+
+sections:
+  - id: locale
+    name: Ancona e Marche
+  - id: italia
+    name: Italia
+  - id: mondo
+    name: Mondo
+  - id: palestina
+    name: Palestina e Medio Oriente
+  - id: economia
+    name: Economia e mercati
+  - id: cripto
+    name: Cripto
+  - id: tech
+    name: Tecnologia
+
+sources:
+  # Locale
+  - { name: ANSA Marche,      url: "https://www.ansa.it/marche/notizie/marche_rss.xml", section: locale }
+  - { name: Cronache Ancona,  url: "https://www.cronacheancona.it/feed/",               section: locale }
+
+  # Italia
+  - { name: Il Post,          url: "https://www.ilpost.it/feed/",                       section: italia }
+  - { name: ANSA,             url: "https://www.ansa.it/sito/ansait_rss.xml",          section: italia }
+  - { name: il manifesto,     url: "https://ilmanifesto.it/feed",                      section: italia }
+
+  # Mondo
+  - { name: Al Jazeera,       url: "https://www.aljazeera.com/xml/rss/all.xml",        section: mondo }
+  - { name: The Guardian,     url: "https://www.theguardian.com/world/rss",            section: mondo }
+  - { name: BBC World,        url: "https://feeds.bbci.co.uk/news/world/rss.xml",      section: mondo }
+
+  # Palestina e Medio Oriente
+  - { name: +972 Magazine,    url: "https://www.972mag.com/feed/",                     section: palestina }
+  - { name: Mondoweiss,       url: "https://mondoweiss.net/feed/",                     section: palestina }
+  - { name: Middle East Eye,  url: "https://www.middleeasteye.net/rss",                section: palestina }
+
+  # Economia e mercati
+  - { name: Il Sole 24 Ore,   url: "https://www.ilsole24ore.com/rss/economia.xml",     section: economia }
+  - { name: CNBC Markets,     url: "https://www.cnbc.com/id/10000664/device/rss/rss.html", section: economia }
+  - { name: Guardian Business, url: "https://www.theguardian.com/business/rss",        section: economia }
+
+  # Cripto
+  - { name: CoinDesk,         url: "https://www.coindesk.com/arc/outboundfeeds/rss/",  section: cripto }
+  - { name: Cointelegraph,    url: "https://cointelegraph.com/rss",                    section: cripto }
+
+  # Tecnologia
+  - { name: Ars Technica,     url: "https://feeds.arstechnica.com/arstechnica/index",  section: tech }
+  - { name: The Verge,        url: "https://www.theverge.com/rss/index.xml",           section: tech }
