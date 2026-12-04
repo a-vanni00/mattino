@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-04",
+ "label": "Venerdì 4 dicembre",
+ "generated_at": "2026-12-04T06:25+01:00",
+ "intro": "",
+ "push": "Inchiesta sisma, Acquaroli 'diffamatorio accusarci di aver fatto entrare la mafia'",
+ "ai": false,
+ "sections": [
+  {
+   "id": "locale",
+   "name": "Ancona e Marche",
+   "items": [
+    {
+     "title": "Inchiesta sisma, Acquaroli 'diffamatorio accusarci di aver fatto entrare la mafia'",
+     "summary": "\"Infiltrazioni nella ricostruzione privata, non mi risultano nelle gare pubbliche\"",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/03/inchiesta-sisma-acquaroli-diffamatorio-accusarci-di-aver-fatto-entrare-la-mafia_166b89d6-f22e-4d16-afb1-c5ee1051755f.html",
+     "time": "2026-12-04T00:23:08+00:00"
+    },
+    {
+     "title": "Acquaroli serra i ranghi a Civitanova: «A testa alta per le Marche contro il fango e le illazioni» (Video)",
+     "summary": "REGIONE - Al teatro Rossini la convention di Fratelli d'Italia per i sei anni di governo. Il presidente ha chiuso l'incontro con una standing ovation e le bandiere sventolate dei militanti: «La legali",
+     "source": "Cronache Ancona",
+     "url": "https://www.cronacheancona.it/2026/12/04/convention-fratelli-ditalia-civitanova-acquaroli-a-testa-alta/640547/",
+     "time": "2026-12-03T23:31:19+00:00"
+    },
+    {
+     "title": "Protesta nelle Marche dopo inchiesta sisma, tensione tra centri sociali e polizia",
+     "summary": "Civitanova, 200 manifestanti contro la giunta. Uova, vernice contro forze dell'ordine",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/03/protesta-nelle-marche-dopo-inchiesta-sisma-tensione-tra-centri-sociali_749ee672-1a01-4b22-88af-b92bcd07b167.html",
+     "time": "2026-12-03T23:01:30+00:00"
+    },
+    {
+     "title": "Sisma, Acquaroli 'chiedono mie dimissioni loro che non si sono mai dimessi'",
+     "summary": "\"Non è giusto distruggere la reputazione delle persone accusandole senza prove\"",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/03/sisma-acquaroli-chiedono-mie-dimissioni-loro-che-non-si-sono-mai_058b7e99-9c7c-4387-85d6-38e40b2d55ea.html",
+     "time": "2026-12-03T22:58:40+00:00"
+    },
+    {
+     "title": "Inchiesta sisma, FdI 'A testa alta', 'Acquaroli onesto, lavora per le Marche'",
+     "summary": "Civitanova Marche uori la protesta. \"Con centrosinistra regione sbandata, ora modello\"",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/03/inchiesta-sisma-fdi-a-testa-alta-acquaroli-onesto-lavora-per-le-marche_7d1d7a1e-8dfc-4ba7-a199-c2bf8e569ac4.html",
+     "time": "2026-12-03T21:45:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "italia",
+   "name": "Italia",
+   "items": [
+    {
+     "title": "'A Jenseng Huang il nulla osta di sicurezza più alto, poteva accedere anche al nucleare'",
+     "summary": "Cnn, lo ha avuto dal 2019, revocato nel marzo del 2026",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/a-jenseng-huang-il-nulla-osta-di-sicurezza-piu-alto-poteva-accedere-anche_b393f035-b73f-4489-bfe9-d977bb620366.html",
+     "time": "2026-12-04T05:17:30+00:00"
+    },
+    {
+     "title": "Meloni incalza von der Leyen: 'Serve un bilancio Ue equilibrato'",
+     "summary": "Un'ora di incontro a Palazzo Chigi. E Le Pen chiederà alla premier di rallentare l'iter",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/03/meloni-riceve-von-der-leyen-serve-un-accordo-equilibrato-sul-bilancio_4aa4e48f-5900-4697-8e4f-874439aee3d7.html",
+     "time": "2026-12-04T04:45:59+00:00"
+    },
+    {
+     "title": "Bill Gates avverte: 'Nei prossimi anni cyberattacchi tutte le settimane'",
+     "summary": "Per il fondatore di Microsoft 'il mondo si sta avviando verso una dipendenza dall'IA'",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/04/gates-avverte-nei-prossimi-anni-cyberattacchi-tutte-le-settimane_bb58af07-7285-4058-bb22-9e22adbdcd68.html",
+     "time": "2026-12-04T04:06:14+00:00"
+    },
+    {
+     "title": "Alex Fontana ha vinto X Factor 2026",
+     "summary": "Avrà un contratto di collaborazione con Warner",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/04/alex-fontana-ha-vinto-x-factor-2026_b021d164-4d91-4f6b-86b9-9f82cef56e7d.html",
+     "time": "2026-12-03T23:21:29+00:00"
+    },
+    {
+     "title": "Eisenkot si libera di Bennett: ora vuole la spallata a Netanyahu",
+     "summary": "La chiave che aprirà, forse, in via definitiva la strada al nuovo governo ha un titolo: «Legge fondamentale: coloro che prestano servizio militare». Si tratta del compromesso politico che i […] The po",
+     "source": "il manifesto",
+     "url": "https://ilmanifesto.it/eisenkot-si-libera-di-bennett-ora-vuole-la-spallata-a-netanyahu",
+     "time": "2026-12-03T23:04:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "name": "Mondo",
+   "items": [
+    {
+     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+     "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T04:38:48+00:00"
+    },
+    {
+     "title": "Taybeh lights Christmas tree days after Israeli settlers torch church",
+     "summary": "Taybeh, the only entirely Christian village in the occupied West Bank, put on a Christmas tree-lighting event.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/taybeh-lights-christmas-tree-days-after-israeli-settlers-torch-church?traffic_source=rss",
+     "time": "2026-12-04T04:36:06+00:00"
+    },
+    {
+     "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+     "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+     "time": "2026-12-04T04:22:31+00:00"
+    },
+    {
+     "title": "AI enables mass surveillance and profiling of the public, study warns",
+     "summary": "AI agents are eroding 'practical obscurity' that made mass surveillance impractical in the past, researchers say.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss",
+     "time": "2026-12-04T04:20:32+00:00"
+    },
+    {
+     "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+     "summary": "Heatwave comes as Australia braces for a severe El Nino this summer, raising fears of a challenging bushfire season.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss",
+     "time": "2026-12-04T03:50:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "palestina",
+   "name": "Palestina e Medio Oriente",
+   "items": [
+    {
+     "title": "Hormuz named one of the most mispronounced words of 2026",
+     "summary": "Hormuz named one of the most mispronounced words of 2026 From Abdul El-Sayed, the first Muslim elected to the US Senate, to the oil chokepoint, the Strait of Hormuz, the most mispronounced words of 20",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hormuz-named-one-most-mispronounced-words-2026",
+     "time": "2026-12-04T05:22:31+00:00"
+    },
+    {
+     "title": "Palestine Tribunal report says Canada complicit in Israel's genocide in Gaza",
+     "summary": "Palestine Tribunal report says Canada complicit in Israel's genocide in Gaza A civil-society tribunal in Canada has concluded that the Canadian government, companies, charities, universities and media",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestine-tribunal-report-says-canada-complicit-israels-genocide-gaza",
+     "time": "2026-12-04T04:42:16+00:00"
+    },
+    {
+     "title": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief",
+     "summary": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief UN Secretary-General Antonio Guterres has called on Israel to \"remove all obstacles to humanitarian relief\", as he warned",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
+     "time": "2026-12-04T04:05:51+00:00"
+    },
+    {
+     "title": "Head of Canadian museum quits over campaigns against Nakba exhibit",
+     "summary": "Head of Canadian museum quits over campaigns against Nakba exhibit Isha Kha, the chief executive officer of the Canadian Museum for Human Rights, has resigned amid controversy over an exhibition on th",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-museum-quits-over-campaigns-against-nakba-exhibit",
+     "time": "2026-12-04T03:47:55+00:00"
+    },
+    {
+     "title": "Mamdani says 'systematic' settler violence against Palestinians must end",
+     "summary": "Mamdani says 'systematic' settler violence against Palestinians must end New York mayor Zohran Mamdani says the \"illegal, systematic violence inflicted by Israeli settlers against Palestinians is unco",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/mamdani-says-systematic-settler-violence-against-palestinians-must-end",
+     "time": "2026-12-04T03:24:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "name": "Economia e mercati",
+   "items": [
+    {
+     "title": "Rinnovabili, nasce Meridius con focus sull’Italia e un budget da 80 milioni",
+     "summary": "Iniziativa dei francesi di Andera Partners con il family office libanese collegato a Indevco. Già in portafoglio impianti solari per 212 MW",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/rinnovabili-nasce-meridius-focus-sull-italia-e-budget-80-milioni-AJwzYXbC",
+     "time": "2026-12-04T05:02:02+00:00"
+    },
+    {
+     "title": "Il futuro del Made in Italy passa dalla conquista dei talenti",
+     "summary": "L’Italia ha un problema di comunicazione. È il secondo Paese al mondo per numero di prodotti che conquistano un posto sul podio delle esportazioni globali. È il primo per influenza...",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/il-futuro-made-italy-passa-conquista-talenti-AJFNKrZC",
+     "time": "2026-12-04T04:42:01+00:00"
+    },
+    {
+     "title": "Meccanica, Aero Service inaugura un nuovo impianto a Mesagne (Brindisi)",
+     "summary": "La società ha investito 32 milioni: si occuperà di riparazioni di componenti per turbine aeronautiche e di uso industriale",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/meccanica-aero-service-inaugura-nuovo-impianto-mesagne-brindisi-AJKd1QbC",
+     "time": "2026-12-04T04:32:01+00:00"
+    },
+    {
+     "title": "Ex Ilva, faro della Procura europea",
+     "summary": "Siderurgia",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/ex-ilva-faro-procura-europea-AJAX9zaC",
+     "time": "2026-12-04T04:10:49+00:00"
+    },
+    {
+     "title": "Triangolo industriale Nord-Ovest, la crescita passa per l’integrazione degli aeroporti",
+     "summary": "Assolombarda, Unione industriali di Torino e Confindustria Genova sostengono la creazione di un maxi-polo con gli scali di Milano, Torino e Genova",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/triangolo-industriale-nord-ovest-crescita-passa-l-integrazione-aeroporti-AJ1caTbC",
+     "time": "2026-12-04T03:02:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cripto",
+   "name": "Cripto",
+   "items": [
+    {
+     "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+     "summary": "",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+     "time": "2026-12-04T04:53:55+00:00"
+    },
+    {
+     "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
+     "summary": "Chainalysis says the transfers represent the largest movement of pre-2011 Bitcoin in at least two years.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-04T04:52:59+00:00"
+    },
+    {
+     "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+     "summary": "",
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+     "time": "2026-12-04T04:16:22+00:00"
+    },
+    {
+     "title": "Trump signs law making data centers pay their own grid costs",
+     "summary": "The law covers AI data centers and crypto mining sites and follows a pledge from Big Tech firms in March to cover the cost of their energy demands.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-04T00:37:19+00:00"
+    },
+    {
+     "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+     "summary": "Japan’s Metaplanet launched a subsidiary in the US just as Bitcoin crashed to new lows. Nvidia boss tells Senators he believes its chips are being smuggled into China.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-03T22:27:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "items": [
+    {
+     "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+     "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+     "time": "2026-12-04T00:06:25+00:00"
+    },
+    {
+     "title": "Silicon Valley, is this your king?",
+     "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously compete",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "time": "2026-12-03T23:15:00+00:00"
+    },
+    {
+     "title": "Rumors of the encryption AI apocalypse keep coming",
+     "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanc",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+     "time": "2026-12-03T22:59:14+00:00"
+    },
+    {
+     "title": "The NSA's six steps to prepare for post-quantum cryptography",
+     "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+     "time": "2026-12-03T22:46:16+00:00"
+    },
+    {
+     "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+     "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+     "time": "2026-12-03T22:27:30+00:00"
+    }
+   ]
+  }
+ ],
+ "failed_sources": [
+  "Il Post",
+  "The Guardian",
+  "+972 Magazine",
+  "Guardian Business"
+ ],
+ "count": 35
+}
