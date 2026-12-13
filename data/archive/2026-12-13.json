@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-13",
+ "label": "Domenica 13 dicembre",
+ "generated_at": "2026-12-13T20:20+01:00",
+ "intro": "",
+ "push": "Rizzo 'la sinistra è finta, transgenica. Impedire il declino dell'Italia'",
+ "ai": false,
+ "sections": [
+  {
+   "id": "locale",
+   "name": "Ancona e Marche",
+   "items": [
+    {
+     "title": "Rizzo 'la sinistra è finta, transgenica. Impedire il declino dell'Italia'",
+     "summary": "Coordinamento regionale nelle Marche. \"Raggiunti 15mila iscritti in Italia\"",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/13/rizzo-la-sinistra-e-finta-transgenica.-impedire-il-declino-dellitalia_32fe6331-b7ad-4922-b0c0-7875dee4cec4.html",
+     "time": "2026-12-13T19:16:03+00:00"
+    },
+    {
+     "title": "Pallavolo Serie B, Loreto travolge Pescara: neroverdi al terzo posto",
+     "summary": "VOLLEY - Terzo successo consecutivo e 19 punti in classifica per i lauretani nel girone E di Serie B, con Torregiani top scorer a quota 19 e chiusura del 2026 in trasferta a Città di Castello",
+     "source": "Cronache Ancona",
+     "url": "https://www.cronacheancona.it/2026/12/13/pallavolo-serie-b-loreto-travolge-pescara-sale-al-terzo-posto/642360/",
+     "time": "2026-12-13T17:56:47+00:00"
+    },
+    {
+     "title": "Inaugurati due nuovi mezzi della Croce Azzurra: uno dedicato a Corrado Palombarani",
+     "summary": "SIROLO - Cerimonia partecipata con istituzioni, associazioni e cittadini, conclusa dalla tradizionale sfilata delle Croci per le vie del paese",
+     "source": "Cronache Ancona",
+     "url": "https://www.cronacheancona.it/2026/12/13/sirolo-inaugurati-due-nuovi-mezzi-croce-azzurra-corrado-palombarani/642347/",
+     "time": "2026-12-13T17:22:14+00:00"
+    },
+    {
+     "title": "La Recanatese ferma l’Ancona, pioggia di fischi sui dorici: il derby finisce 1-1",
+     "summary": "SERIE D - Segnano Doria per i leopardiani e Manuzzi su rigore per gli ospiti. La squadra di Giandonato, squalificato, gioca una partita ordinata e merita il punto, mentre per la formazione di Maurizi ",
+     "source": "Cronache Ancona",
+     "url": "https://www.cronacheancona.it/2026/12/13/la-recanatese-ferma-lancona-pioggia-di-fischi-sui-dorici-il-derby-finisce-1-1/642336/",
+     "time": "2026-12-13T16:16:22+00:00"
+    },
+    {
+     "title": "Putzu ad Atreju, 'grazie al presidente Acquaroli per il grande lavoro per le Marche'",
+     "summary": "Il capogruppo FdI a Roma, \"continueremo a lavorare con la stessa passione di sempre\"",
+     "source": "ANSA Marche",
+     "url": "https://www.ansa.it/marche/notizie/2026/12/13/putzu-ad-atreju-grazie-al-presidente-acquaroli-per-il-grande-lavoro-per-le-marche_b2962e10-be31-4068-93c6-4b111b2f6b25.html",
+     "time": "2026-12-13T15:55:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "italia",
+   "name": "Italia",
+   "items": [
+    {
+     "title": "Ancora un ragazzo accoltellato a Milano, la rissa in diretta social",
+     "summary": "L'aggressione di notte in zona Bicocca, feriti anche due amici. Fermato un 21enne",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/tre-ragazzi-aggrediti-a-milano-uno-accoltellato-e-in-gravi-condizioni_f3d0399d-2bf8-46a3-84ac-6ae932ec80e5.html",
+     "time": "2026-12-13T19:09:53+00:00"
+    },
+    {
+     "title": "Serie A: Parma-Fiorentina 1-0",
+     "summary": "Decisivo un gol di Elphege al 38', i viola sbagliano un rigore",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/12/serie-a-domenica-alle-18-in-campo-parma-fiorentina-diretta_f005d8a2-e4f4-42b0-b821-072880d802c1.html",
+     "time": "2026-12-13T19:04:45+00:00"
+    },
+    {
+     "title": "Mondiale Under 17, l'Italia batte la Spagna 3-1, per la prima volta è campione del mondo",
+     "summary": "A Doha gli azzurrini vincono e fanno la storia del calcio giovanile",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/13/mondiale-under-17-litalia-batte-la-spagna-3-1-per-la-prima-volta-e-campione-del_47c3a679-ecc2-4d0f-8726-88c511d952e9.html",
+     "time": "2026-12-13T18:59:53+00:00"
+    },
+    {
+     "title": "Accordo raggiunto sul condono, c'è il parere favorevole di Giuli",
+     "summary": "Il Mic ha ottenuto i 12 mesi effettivi per il parere delle soprintendenze. Il ministro: 'Intesa ragionevole'",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html",
+     "time": "2026-12-13T18:50:51+00:00"
+    },
+    {
+     "title": "Tensione nel Campo largo, domani incontro tra Conte e Schlein",
+     "summary": "L'ex premier: 'Lo stop al tavolo non a causa del M5s, avevamo cercato una mediazione. Pronto al confronto con tutti su un progetto progressista vincente'",
+     "source": "ANSA",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/13/tensione-nel-campo-largo-domani-incontro-tra-conte-e-schlein_aa6598cb-260b-48ef-b5cc-66d4b84166e3.html",
+     "time": "2026-12-13T15:59:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "name": "Mondo",
+   "items": [
+    {
+     "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+     "summary": "A sports hall has become the centre of a huge community relief effort after deadly factory blasts near Belgrade.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss",
+     "time": "2026-12-13T18:21:32+00:00"
+    },
+    {
+     "title": "Republicans win final two seats in US Congress",
+     "summary": "Republicans have secured the final congressional runoffs.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss",
+     "time": "2026-12-13T17:29:40+00:00"
+    },
+    {
+     "title": "Somalia relaunches national airline after 35-year absence from the skies",
+     "summary": "Somalia seeks to boost its economy and strengthen ties with its diaspora as its airline enters a competitive market.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss",
+     "time": "2026-12-13T16:58:28+00:00"
+    },
+    {
+     "title": "India and Canada strike landmark trade deal after years of tensions",
+     "summary": "India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss",
+     "time": "2026-12-13T16:55:58+00:00"
+    },
+    {
+     "title": "France’s Greens vote to back Melenchon for president",
+     "summary": "Green leader Marine Tondelier withdraws from presidential race, throws support behind Melenchon to defeat far right.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss",
+     "time": "2026-12-13T16:47:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "palestina",
+   "name": "Palestina e Medio Oriente",
+   "items": [
+    {
+     "title": "Araghchi says Iran wants to expand relations with Libya",
+     "summary": "Araghchi says Iran wants to expand relations with Libya Iran’s Foreign Minister Abbas Araghchi affirmed Tehran’s readiness to expand ties with Libya across all sectors after meeting the country's acti",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-wants-expand-relations-libya",
+     "time": "2026-12-13T19:19:08+00:00"
+    },
+    {
+     "title": "Israeli drone drops explosive devices over Lebanon’s Tyre district",
+     "summary": "Israeli drone drops explosive devices over Lebanon’s Tyre district An Israeli drone dropped explosive devices over Wadi Zibqin in the country’s Tyre district in southern Lebanon, the country's Nationa",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-drops-explosive-devices-over-lebanons-tyre-district",
+     "time": "2026-12-13T19:05:28+00:00"
+    },
+    {
+     "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
+     "summary": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian At least one person has been killed and several others injured in an Israeli drone attack in Khan Youn",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-seven-after-israeli-attack-khan-younis-kills-least",
+     "time": "2026-12-13T18:56:39+00:00"
+    },
+    {
+     "title": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency",
+     "summary": "Two children killed, 17 civilians injured in Houthi attacks on Taiz, says Yemen news agency Two children were killed and 17 civilians injured in Houthi shelling and sniper attacks on the beseiged city",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-children-killed-17-civilians-injured-houthi-attacks-taiz-says-yemen",
+     "time": "2026-12-13T18:27:36+00:00"
+    },
+    {
+     "title": "Houthis, Yemeni government blame each other for Taiz seige",
+     "summary": "Houthis, Yemeni government blame each other for Taiz seige Yemen’s top diplomat Afrah al-Zouba said on Sunday that the Houthis have tightened the siege and cut internet services in Taiz to force the c",
+     "source": "Middle East Eye",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-yemeni-government-blame-each-other-taiz-seige",
+     "time": "2026-12-13T18:17:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "economia",
+   "name": "Economia e mercati",
+   "items": [
+    {
+     "title": "«Innovazione e qualità possono aiutare le imprese made in Italy»",
+     "summary": "«Sono andato per la prima volta in Cina nel 2000, per una ricerca comparata sui distretti italiani e quelli del Guandong. Capo della missione era il professor Patrizio Bianchi. I...",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/innovazione-e-qualita-possono-aiutare-imprese-made-italy-AJnV65kC",
+     "time": "2026-12-13T18:23:00+00:00"
+    },
+    {
+     "title": "Egnazia ospitalità italiana, tour in 5 tappe alla ricerca di 100 talenti",
+     "summary": "La società alberghiera di Aldo Melpignano selezionerà sia professionisti che giovani che crescerà attraverso un percorso di formazione",
+     "source": "Il Sole 24 Ore",
+     "url": "https://www.ilsole24ore.com/art/egnatia-ospitalita-italiana-tour-5-tappe-ricerca-100-talenti-AJV0QHjC",
+     "time": "2026-12-13T07:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cripto",
+   "name": "Cripto",
+   "items": [
+    {
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-13T14:25:00+00:00"
+    },
+    {
+     "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+     "summary": "“For the average citizen, online sports betting is inescapable,” the report said.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-13T12:15:00+00:00"
+    },
+    {
+     "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+     "summary": "Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-13T10:11:00+00:00"
+    },
+    {
+     "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+     "summary": "The protocol asked for 90% of the stolen funds within 48 hours after an attacker manipulated hyloSOL pricing and hit its earn pool.",
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "time": "2026-12-13T07:07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Tecnologia",
+   "items": [
+    {
+     "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+     "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which in",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
+     "time": "2026-12-13T15:34:23+00:00"
+    },
+    {
+     "title": "My favorite albums of 2026",
+     "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my ",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+     "time": "2026-12-13T15:30:00+00:00"
+    },
+    {
+     "title": "Sega wants players to vote on what franchise to bring back in 2027",
+     "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
+     "time": "2026-12-13T15:28:44+00:00"
+    },
+    {
+     "title": "Boox’s Picco takes the tiny e-reader crown",
+     "summary": "Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s atte",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+     "time": "2026-12-13T15:00:00+00:00"
+    },
+    {
+     "title": "Why I’m returning the hottest cameras of the year",
+     "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-",
+     "source": "The Verge",
+     "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+     "time": "2026-12-13T14:00:00+00:00"
+    }
+   ]
+  }
+ ],
+ "failed_sources": [
+  "Il Post",
+  "The Guardian",
+  "+972 Magazine",
+  "Guardian Business",
+  "CoinDesk"
+ ],
+ "count": 31
+}
